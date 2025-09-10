@@ -1,0 +1,2 @@
+# OOPS_1
+X-86.  RISC.   ARM
